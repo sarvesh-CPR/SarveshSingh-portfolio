@@ -8,8 +8,8 @@ function Hero() {
     <section className="relative overflow-hidden pt-28 sm:pt-36">
       <PageContainer className="grid min-h-[calc(100vh-8rem)] items-center gap-10 pb-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
         <div className="relative z-10">
-          <p className="mb-7 text-sm font-medium uppercase tracking-[0.22em] text-[var(--accent)] sm:text-lg lg:text-[21px]">Cloud & Integration Engineer</p>
-          <h1 className="max-w-3xl text-6xl leading-[0.92] sm:text-8xl lg:text-[7.2rem]">Sarveshwar<br /><span className="text-[var(--muted)]">Singh</span></h1>
+          <p className="mb-7 text-sm font-medium uppercase tracking-[0.22em] text-[var(--accent)] sm:text-lg lg:text-[20px]">Cloud & Integration Engineer</p>
+          <h1 className="max-w-3xl text-6xl leading-[0.92] sm:text-8xl lg:text-[6.2rem]">Sarveshwar<br /><span className="text-[var(--muted)]">Singh</span></h1>
           <p className="mt-8 max-w-xl text-base leading-8 text-[var(--body)] sm:text-lg">
             I build the APIs, integrations, and backend systems that connect enterprise applications — using MuleSoft, Salesforce, Java, and Spring Boot.
           </p>

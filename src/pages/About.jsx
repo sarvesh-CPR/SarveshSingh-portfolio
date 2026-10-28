@@ -44,7 +44,7 @@ const certifications = [
   ["Java Full Stack Internship Certificate", "AAM InfoTech"],
   ["Frontend Development Internship Certificate", "Ducat"],
   ["Cloud Computing & IT System Administration Certificate", "RSB Systems"],
-  ["Java Full Stack Development Program (Ongoing)", "Ducat"],
+  ["Java Full Stack Development Program", "Ducat"],
   ["Workshop on Cloud Computing using Microsoft Azure", "COGNIZANCE, IIT Roorkee"],
 ];
 
